@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin kirish — ASIL BRENT</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body>
+  <main class="admin-login-page">
+    <div class="admin-login-card">
+      <div>
+        <span class="admin-badge">Admin panel</span>
+        <h1 style="margin-top: var(--space-3);">ASIL BRENT boshqaruvi</h1>
+      </div>
+
+      <form class="admin-form" data-admin-login-form>
+        <p class="field__error" role="alert" data-admin-login-error hidden></p>
+
+        <div class="field">
+          <label for="admin-username" class="field__label">Login</label>
+          <input id="admin-username" name="username" type="text" class="input" placeholder="admin" required>
+        </div>
+
+        <div class="field">
+          <label for="admin-password" class="field__label">Parol</label>
+          <input id="admin-password" name="password" type="password" class="input" placeholder="admin123" required>
+        </div>
+
+        <button type="submit" class="btn btn--primary">Kirish</button>
+      </form>
+
+      <p class="text-small text-muted">
+        V1 demo kirish: login <strong>admin</strong>, parol <strong>admin123</strong>. <a href="../index.html" class="btn--link">Saytga qaytish</a>
+      </p>
+    </div>
+  </main>
+
+  <script type="module" src="../js/admin/login.js"></script>
+</body>
+</html>

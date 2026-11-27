@@ -1,0 +1,120 @@
+/* ==========================================================================
+   Design Tokens — Barcha dizayn qiymatlari shu faylda saqlanadi.
+   Manba: dizayn-context.md
+   ========================================================================== */
+
+:root {
+  /* --- Ranglar --- */
+  --color-bg:             #FFFFFF;  /* Sahifa foni */
+  --color-surface:        #F3F3F2;  /* Tugma, input va yengil yuzalar */
+  --color-surface-hover:  #E8E8E6;  /* Ikkinchi darajali tugma hover holati */
+  --color-surface-media:  #E6E6E4;  /* Mahsulot rasmi ortidagi tekis fon */
+  --color-border:         #E2E2E0;  /* Ingichka ajratuvchi chiziqlar */
+
+  /* --- Matn ranglari --- */
+  --color-text:           #0A0A0A;  /* Sarlavha va asosiy matn */
+  --color-text-muted:     #6B6B6B;  /* Ikkinchi darajali matn */
+  --color-text-subtle:    #9A9A98;  /* Izoh va placeholder */
+
+  /* --- Harakat (tugma) ranglari --- */
+  --color-action:         #0A0A0A;  /* Asosiy tugma foni */
+  --color-action-hover:   #242424;  /* Asosiy tugma hover foni */
+  --color-action-text:    #FFFFFF;  /* Asosiy tugma matni */
+
+  /* --- Urg'u va holat ranglari --- */
+  --color-accent:         #D7261E;  /* FAQAT Sale / chegirma va xato holatlari */
+  --color-success:        #1F7A4D;  /* Tasdiq va muvaffaqiyat holati */
+
+  /* --- Tipografiya --- */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Shrift o'lchamlari (Mobile-first: avval mobil qiymatlar) */
+  --text-hero-size:       2.5rem;   /* 40px */
+  --text-hero-lh:         0.98;
+  --text-hero-ls:         -0.03em;
+
+  --text-h1-size:         2rem;     /* 32px */
+  --text-h1-lh:           1.1;
+  --text-h1-ls:           -0.02em;
+
+  --text-h2-size:         1.5rem;   /* 24px */
+  --text-h2-lh:           1.15;
+  --text-h2-ls:           -0.015em;
+
+  --text-h3-size:         1.125rem; /* 18px */
+  --text-h3-lh:           1.25;
+  --text-h3-ls:           -0.01em;
+
+  --text-body-size:       0.9375rem;/* 15px */
+  --text-body-lh:         1.6;
+
+  --text-small-size:      0.8125rem;/* 13px */
+  --text-small-lh:        1.5;
+
+  --text-label-size:      0.75rem;  /* 12px */
+  --text-label-lh:        1.2;
+  --text-label-ls:        0.08em;
+
+  /* Shrift og'irliklari */
+  --weight-regular:       400;
+  --weight-medium:        500;
+  --weight-semibold:      600;
+  --weight-bold:          700;
+
+  /* Matn qatorining maksimal kengligi */
+  --measure:              65ch;
+
+  /* --- Oraliqlar (8px tizimi) --- */
+  --space-1:              4px;
+  --space-2:              8px;
+  --space-3:              12px;
+  --space-4:              16px;
+  --space-5:              24px;
+  --space-6:              32px;
+  --space-7:              48px;
+  --space-8:              64px;
+  --space-9:              96px;
+  --space-10:             144px;
+
+  /* --- Maket (Layout) --- */
+  --container-max:        1360px;
+  --gutter:               20px;     /* Mobil yon bo'shliq */
+  --section-gap:          var(--space-8);
+
+  /* --- Burchaklar (Radius) --- */
+  --radius-media:         16px;     /* Mahsulot rasmi freymi */
+  --radius-ui:            8px;      /* Input, o'lcham tanlagich */
+  --radius-btn:           999px;    /* Tugmalar (pill) */
+
+  /* --- Element o'lchamlari --- */
+  --control-height:       52px;     /* Tugma va input balandligi */
+  --touch-target:         44px;     /* Minimal bosish maydoni */
+  --border-width:         1px;
+  --border-width-focus:   1.5px;
+
+  /* --- Harakat va animatsiyalar --- */
+  --ease-out:             cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast:             180ms;    /* Hover, tugma */
+  --dur-base:             320ms;    /* Panel, menyu */
+  --dur-slow:             700ms;    /* Sahifa kirish, hero */
+  --dur-media:            500ms;    /* Rasm hover */
+
+  /* --- Qatlamlar (z-index) --- */
+  --z-header:             100;
+  --z-drawer:             200;
+}
+
+/* Desktop (1024px va undan katta) uchun o'zgaruvchi yangilanishlari */
+@media (min-width: 1024px) {
+  :root {
+    --text-hero-size:     5.5rem;   /* 88px */
+    --text-h1-size:       3rem;     /* 48px */
+    --text-h2-size:       2rem;     /* 32px */
+    --text-h3-size:       1.25rem;  /* 20px */
+    --text-body-size:     1rem;     /* 16px */
+    --text-small-size:    0.875rem; /* 14px */
+
+    --gutter:             48px;     /* Desktop yon bo'shliq */
+    --section-gap:        var(--space-9);
+  }
+}

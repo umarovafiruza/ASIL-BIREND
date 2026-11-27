@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog — ASIL BRENT Erkaklar oyoq kiyimi</title>
+  <meta name="description" content="Erkaklar poyabzali katalogi: krossovkalar, klassik tuflilar, botinkalar va sandallar.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uz_UZ">
+  <meta property="og:title" content="Katalog — ASIL BRENT Erkaklar oyoq kiyimi">
+  <meta property="og:description" content="Erkaklar poyabzali katalogi: krossovkalar, klassik tuflilar, botinkalar va sandallar.">
+  <meta property="og:image" content="assets/images/shoe-sneaker-white.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/catalog.css">
+</head>
+<body>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header" data-header>
+    <div class="container">
+      <div class="site-header__top">
+        <a href="index.html" class="logo" aria-label="ASIL BRENT bosh sahifasi">ASIL BRENT</a>
+
+        <!-- Desktop qidiruv -->
+        <div class="header-search">
+          <form class="header-search__form" action="catalog.html" method="get" role="search" data-search-form>
+            <svg class="header-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <label for="desktop-search" class="sr-only">Poyabzal qidirish</label>
+            <input
+              id="desktop-search"
+              class="header-search__input"
+              type="search"
+              name="q"
+              placeholder="Model yoki brend boʻyicha qidirish..."
+              data-search-input
+            >
+          </form>
+        </div>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn header-actions__mobile-search"
+            aria-label="Qidiruvni ochish"
+            aria-expanded="false"
+            data-search-toggle
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+          </button>
+
+          <a href="favorites.html" class="icon-btn header-actions__desktop-fav" aria-label="Sevimlilar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M12 20.5s-7.5-4.7-7.5-10.2A4.3 4.3 0 0 1 8.8 6c1.5 0 2.6.8 3.2 1.8.6-1 1.7-1.8 3.2-1.8a4.3 4.3 0 0 1 4.3 4.3c0 5.5-7.5 10.2-7.5 10.2z"></path>
+            </svg>
+          </a>
+
+          <a href="cart.html" class="icon-btn" aria-label="Savat">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M6 8h12l-1 12H7L6 8z"></path>
+              <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+            </svg>
+            <span class="icon-btn__badge" aria-label="Savatdagi mahsulotlar soni">0</span>
+          </a>
+          <a href="login.html" class="icon-btn header-actions__desktop-fav" aria-label="Kirish" data-auth-link>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"></path>
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn header-actions__burger"
+            aria-label="Menyuni ochish"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-menu-open
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobil qidiruv paneli -->
+      <div class="mobile-search" data-mobile-search hidden>
+        <form class="header-search__form" action="catalog.html" method="get" role="search" data-search-form>
+          <svg class="header-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <label for="mobile-search-input" class="sr-only">Poyabzal qidirish</label>
+          <input
+            id="mobile-search-input"
+            class="header-search__input"
+            type="search"
+            name="q"
+            placeholder="Model yoki brend boʻyicha qidirish..."
+            data-search-input
+          >
+        </form>
+      </div>
+    </div>
+
+    <nav class="header-nav" aria-label="Asosiy toifalar">
+      <div class="container">
+        <ul class="header-nav__list">
+          <li><a href="catalog.html?category=krossovka" class="header-nav__link">Krossovkalar</a></li>
+          <li><a href="catalog.html?category=klassik" class="header-nav__link">Klassik</a></li>
+          <li><a href="catalog.html?category=botinka" class="header-nav__link">Botinkalar</a></li>
+          <li><a href="catalog.html?category=sandal" class="header-nav__link">Sandallar</a></li>
+          <li><a href="catalog.html?tag=yangi" class="header-nav__link">Yangi</a></li>
+          <li><a href="catalog.html?tag=sale" class="header-nav__link header-nav__link--sale">Sale</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobil to'liq ekranli menyu -->
+  <div id="mobile-menu" class="mobile-menu" data-mobile-menu hidden role="dialog" aria-modal="true" aria-label="Mobil menyu">
+    <div class="mobile-menu__top">
+      <a href="index.html" class="logo">ASIL BRENT</a>
+      <button type="button" class="icon-btn" aria-label="Menyuni yopish" data-menu-close>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <nav aria-label="Mobil toifalar">
+      <ul class="mobile-menu__list">
+        <li><a href="catalog.html?category=krossovka" class="mobile-menu__link">Krossovkalar</a></li>
+        <li><a href="catalog.html?category=klassik" class="mobile-menu__link">Klassik</a></li>
+        <li><a href="catalog.html?category=botinka" class="mobile-menu__link">Botinkalar</a></li>
+        <li><a href="catalog.html?category=sandal" class="mobile-menu__link">Sandallar</a></li>
+        <li><a href="catalog.html?tag=yangi" class="mobile-menu__link">Yangi</a></li>
+        <li><a href="catalog.html?tag=sale" class="mobile-menu__link mobile-menu__link--sale">Sale</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu__footer">
+      <a href="favorites.html" class="btn btn--secondary">Sevimlilar</a>
+      <a href="login.html" class="btn btn--primary" data-auth-link data-auth-label>Kirish</a>
+    </div>
+  </div>
+
+  <!-- ======================== ASOSIY QISM ======================== -->
+  <main>
+    <!-- Sahifa sarlavhasi va saralash -->
+    <section class="catalog-header">
+      <div class="container">
+        <nav aria-label="Sahifa yoʻli">
+          <ol class="breadcrumb">
+            <li class="breadcrumb__item">
+              <a href="index.html" class="breadcrumb__link">Bosh sahifa</a>
+              <span class="breadcrumb__sep" aria-hidden="true">/</span>
+            </li>
+            <li class="breadcrumb__item">
+              <span class="breadcrumb__current" aria-current="page" data-breadcrumb-title>Katalog</span>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="catalog-header__top">
+          <div class="catalog-header__title-wrap">
+            <h1 data-catalog-title>Barcha poyabzallar</h1>
+            <span class="catalog-header__count" data-result-count></span>
+          </div>
+
+          <div class="catalog-toolbar">
+            <button
+              type="button"
+              class="btn btn--secondary catalog-toolbar__filter-btn"
+              data-filter-open
+              aria-controls="filter-panel"
+              aria-expanded="false"
+            >
+              Filtrlar
+            </button>
+
+            <div class="catalog-sort">
+              <label for="sort-select" class="text-small text-muted">Saralash:</label>
+              <select id="sort-select" class="catalog-sort__select" data-sort-select>
+                <option value="yangi">Yangi</option>
+                <option value="price-asc">Arzon → qimmat</option>
+                <option value="price-desc">Qimmat → arzon</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog asosiy qismi -->
+    <div class="container">
+      <div class="catalog-layout">
+        <!-- Filtrlar paneli -->
+        <aside id="filter-panel" class="filter-panel" data-filter-panel hidden aria-label="Mahsulot filtrlari">
+          <div class="filter-panel__mobile-head">
+            <h2>Filtrlar</h2>
+            <button type="button" class="icon-btn" aria-label="Filtrlarni yopish" data-filter-close>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Toifa -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Toifa</h3>
+            <div class="filter-options">
+              <label class="filter-check">
+                <input type="radio" name="category" value="" checked>
+                <span>Barchasi</span>
+              </label>
+              <label class="filter-check">
+                <input type="radio" name="category" value="krossovka">
+                <span>Krossovkalar</span>
+              </label>
+              <label class="filter-check">
+                <input type="radio" name="category" value="klassik">
+                <span>Klassik</span>
+              </label>
+              <label class="filter-check">
+                <input type="radio" name="category" value="botinka">
+                <span>Botinkalar</span>
+              </label>
+              <label class="filter-check">
+                <input type="radio" name="category" value="sandal">
+                <span>Sandallar</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Maxsus bo'lim (Yangi / Sale) -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Toʻplam</h3>
+            <div class="filter-options">
+              <label class="filter-check">
+                <input type="checkbox" value="yangi" data-filter-tag>
+                <span>Yangi kelganlar</span>
+              </label>
+              <label class="filter-check">
+                <input type="checkbox" value="sale" data-filter-tag>
+                <span>Sale / Chegirma</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- O'lcham -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Oʻlcham</h3>
+            <div class="filter-sizes" data-size-filters>
+              <button type="button" class="size-chip" data-size="40" aria-pressed="false">40</button>
+              <button type="button" class="size-chip" data-size="41" aria-pressed="false">41</button>
+              <button type="button" class="size-chip" data-size="42" aria-pressed="false">42</button>
+              <button type="button" class="size-chip" data-size="43" aria-pressed="false">43</button>
+              <button type="button" class="size-chip" data-size="44" aria-pressed="false">44</button>
+            </div>
+          </div>
+
+          <!-- Rang -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Rang</h3>
+            <div class="filter-colors" data-color-filters>
+              <button type="button" class="color-chip" data-color="Oq" aria-pressed="false">
+                <span class="color-chip__dot" style="background-color: #F3F3F2;"></span>
+                <span>Oq</span>
+              </button>
+              <button type="button" class="color-chip" data-color="Qora" aria-pressed="false">
+                <span class="color-chip__dot" style="background-color: #0A0A0A;"></span>
+                <span>Qora</span>
+              </button>
+              <button type="button" class="color-chip" data-color="Jigarrang" aria-pressed="false">
+                <span class="color-chip__dot" style="background-color: #4E3222;"></span>
+                <span>Jigarrang</span>
+              </button>
+              <button type="button" class="color-chip" data-color="Qumrang" aria-pressed="false">
+                <span class="color-chip__dot" style="background-color: #C2A98A;"></span>
+                <span>Qumrang</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Narx oralig'i -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Narx (soʻm)</h3>
+            <div class="filter-price-row">
+              <div>
+                <label for="min-price" class="sr-only">Minimal narx</label>
+                <input id="min-price" type="number" class="input" placeholder="Dan" min="0" step="50000" data-min-price>
+              </div>
+              <div>
+                <label for="max-price" class="sr-only">Maksimal narx</label>
+                <input id="max-price" type="number" class="input" placeholder="Gacha" min="0" step="50000" data-max-price>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brend -->
+          <div class="filter-group">
+            <h3 class="text-label filter-group__title">Brend</h3>
+            <div class="filter-options" data-brand-filters></div>
+          </div>
+
+          <div class="filter-panel__mobile-foot">
+            <button type="button" class="btn btn--secondary" data-clear-all>Tozalash</button>
+            <button type="button" class="btn btn--primary" data-filter-close>Natijalarni koʻrish</button>
+          </div>
+        </aside>
+
+        <!-- Mahsulotlar maydoni -->
+        <section aria-label="Mahsulotlar roʻyxati">
+          <!-- Faol filtrlar -->
+          <div class="active-filters" data-active-filters hidden></div>
+
+          <!-- Mahsulotlar tarmog'i (yuklanishda skeleton ko'rinadi) -->
+          <div class="catalog-grid" data-catalog-grid>
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-box"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+              <div class="skeleton-line skeleton-line--price"></div>
+            </div>
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-box"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+              <div class="skeleton-line skeleton-line--price"></div>
+            </div>
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-box"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+              <div class="skeleton-line skeleton-line--price"></div>
+            </div>
+            <div class="skeleton-card" aria-hidden="true">
+              <div class="skeleton-box"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--short"></div>
+              <div class="skeleton-line skeleton-line--price"></div>
+            </div>
+          </div>
+
+          <!-- Bo'sh natija holati -->
+          <div class="empty-state" data-empty-state hidden>
+            <h2>Hech narsa topilmadi</h2>
+            <p class="text-body empty-state__desc">
+              Tanlangan filtrlar yoki qidiruv soʻrovi boʻyicha mos poyabzal topilmadi. Filtrlarni yumshatib koʻring.
+            </p>
+            <button type="button" class="btn btn--primary" data-clear-all>Filtrlarni tozalash</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a href="index.html" class="logo">ASIL BRENT</a>
+          <p class="text-small text-muted">
+            Erkaklar uchun tanlangan zamonaviy va klassik oyoq kiyimlar doʻkoni.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-label site-footer__heading">Toifalar</h2>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html?category=krossovka" class="site-footer__link">Krossovkalar</a></li>
+            <li><a href="catalog.html?category=klassik" class="site-footer__link">Klassik</a></li>
+            <li><a href="catalog.html?category=botinka" class="site-footer__link">Botinkalar</a></li>
+            <li><a href="catalog.html?category=sandal" class="site-footer__link">Sandallar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-label site-footer__heading">Maʼlumot</h2>
+          <ul class="site-footer__list">
+            <li><a href="about.html" class="site-footer__link">Biz haqimizda</a></li>
+            <li><a href="delivery.html" class="site-footer__link">Yetkazib berish va toʻlov</a></li>
+            <li><a href="returns.html" class="site-footer__link">Qaytarish shartlari</a></li>
+            <li><a href="contact.html" class="site-footer__link">Aloqa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-label site-footer__heading">Aloqa</h2>
+          <ul class="site-footer__list">
+            <li><a href="tel:+998901234567" class="site-footer__link">+998 90 123 45 67</a></li>
+            <li><a href="#" class="site-footer__link">Telegram</a></li>
+            <li><a href="#" class="site-footer__link">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ASIL BRENT. Barcha huquqlar himoyalangan.</p>
+        <div class="site-footer__legal">
+          <a href="privacy.html" class="site-footer__link">Maxfiylik siyosati</a>
+          <a href="terms.html" class="site-footer__link">Foydalanish shartlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/catalog.js"></script>
+</body>
+</html>

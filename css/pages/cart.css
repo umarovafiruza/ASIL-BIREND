@@ -1,0 +1,315 @@
+/* ==========================================================================
+   Cart & Checkout CSS — Savat, buyurtma berish va tasdiqlash sahifalari.
+   Barcha qiymatlar tokens.css dan olinadi.
+   ========================================================================== */
+
+.cart-page {
+  min-height: 55vh;
+  padding-block: var(--space-5) var(--space-9);
+}
+
+.cart-page__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+/* 1. Ikki ustunli maket (Chapda ro'yxat/forma, o'ngda xulosa) */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-7);
+}
+
+@media (min-width: 1024px) {
+  .cart-layout {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: start;
+    gap: var(--space-8);
+  }
+}
+
+/* 2. Savat qatorlari */
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: calc(var(--space-8) + var(--space-5)) 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-5);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+@media (min-width: 768px) {
+  .cart-item {
+    grid-template-columns: calc(var(--space-9) + var(--space-4)) 1fr;
+    gap: var(--space-5);
+  }
+}
+
+.cart-item__media {
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-surface-media);
+  border-radius: var(--radius-ui);
+  overflow: hidden;
+}
+
+.cart-item__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cart-item__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.cart-item__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.cart-item__title {
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-semibold);
+}
+
+.cart-item__meta {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}
+
+.cart-item__price {
+  font-weight: var(--weight-semibold);
+  white-space: nowrap;
+}
+
+.cart-item__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+/* Soni (- / +) boshqaruvi */
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-btn);
+}
+
+.qty-stepper__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  font-size: var(--text-h3-size);
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+
+.qty-stepper__btn:hover {
+  background-color: var(--color-surface);
+}
+
+.qty-stepper__val {
+  min-width: var(--space-6);
+  text-align: center;
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+}
+
+/* 3. O'ng taraf: Xulosa kartasi */
+.summary-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-media);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+@media (min-width: 1024px) {
+  .summary-card {
+    position: sticky;
+    top: var(--space-5);
+  }
+}
+
+.summary-rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-small-size);
+}
+
+.summary-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.summary-total__value {
+  font-size: var(--text-h2-size);
+  font-weight: var(--weight-semibold);
+}
+
+.summary-card__cta {
+  width: 100%;
+}
+
+/* 4. Bo'sh savat */
+.cart-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding-block: var(--space-8);
+}
+
+.cart-empty[hidden] {
+  display: none;
+}
+
+.cart-empty__desc {
+  color: var(--color-text-muted);
+  max-width: var(--measure);
+}
+
+/* 5. Checkout formasi */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.checkout-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.checkout-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .checkout-fields--two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.radio-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .radio-group {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.radio-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: var(--border-width-focus) solid transparent;
+  border-radius: var(--radius-ui);
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.radio-card:has(input:checked) {
+  background-color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+.radio-card input {
+  margin-top: var(--space-1);
+  accent-color: var(--color-action);
+}
+
+.radio-card__title {
+  display: block;
+  font-weight: var(--weight-medium);
+}
+
+.radio-card__desc {
+  display: block;
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}
+
+.checkout-mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.checkout-mini-item {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-small-size);
+}
+
+/* 6. Buyurtma tasdiqlandi sahifasi */
+.order-success {
+  max-width: calc(var(--space-10) * 4.5);
+  margin-inline: auto;
+  padding-block: var(--space-7);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.order-success__badge {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-surface);
+  color: var(--color-success);
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-semibold);
+}
+
+.order-success__box {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-media);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}

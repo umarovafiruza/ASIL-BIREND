@@ -1,0 +1,447 @@
+/* ==========================================================================
+   Product CSS — Mahsulot sahifasi (Nike referensi asosida).
+   Barcha qiymatlar tokens.css dan olinadi.
+   ========================================================================== */
+
+.product-page {
+  padding-top: var(--space-5);
+  padding-bottom: calc(var(--control-height) + var(--space-7));
+}
+
+@media (min-width: 1024px) {
+  .product-page {
+    padding-bottom: var(--space-8);
+  }
+}
+
+/* 1. Ikki ustunli asosiy maket: chapda galereya (~60%), o'ngda ma'lumot (~40%) */
+.product-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-5);
+}
+
+@media (min-width: 1024px) {
+  .product-layout {
+    grid-template-columns: 1.45fr 1fr;
+    gap: var(--space-8);
+    align-items: start;
+  }
+}
+
+/* 2. Galereya */
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.gallery__stage {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-surface-media);
+  border-radius: var(--radius-media);
+  overflow: hidden;
+}
+
+/* Mobilda gorizontal surish (swipe) */
+.gallery__track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.gallery__track::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery__slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+}
+
+.gallery__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+
+.gallery__img.is-fading {
+  opacity: 0;
+}
+
+/* Thumbnail qatori */
+.gallery__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+}
+
+.gallery__thumb {
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-surface-media);
+  border-radius: var(--radius-ui);
+  overflow: hidden;
+  border: var(--border-width-focus) solid transparent;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.gallery__thumb[aria-current="true"] {
+  border-color: var(--color-text);
+}
+
+.gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 3. Ma'lumot bloki (Desktopda sticky) */
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+@media (min-width: 1024px) {
+  .product-info {
+    position: sticky;
+    top: var(--space-5);
+  }
+}
+
+.product-info__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.product-info__meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.product-info__rating {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+.product-info__prices {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-top: var(--space-1);
+}
+
+.product-info__price {
+  font-size: var(--text-h2-size);
+  font-weight: var(--weight-semibold);
+}
+
+.product-info__old-price {
+  font-size: var(--text-body-size);
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+.product-info__sale-tag {
+  font-size: var(--text-label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--text-label-ls);
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* 4. Rang tanlash */
+.option-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.option-block__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.color-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  padding: var(--space-1);
+  border: var(--border-width-focus) solid var(--color-border);
+  border-radius: var(--radius-btn);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.swatch[aria-pressed="true"] {
+  border-color: var(--color-text);
+}
+
+.swatch__fill {
+  width: var(--space-6);
+  height: var(--space-6);
+  border-radius: var(--radius-btn);
+  border: var(--border-width) solid var(--color-border);
+}
+
+/* 5. O'lcham tanlagich */
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+}
+
+@media (min-width: 480px) {
+  .size-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.size-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-height);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-ui);
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-medium);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.size-btn:hover:not(:disabled) {
+  border-color: var(--color-text);
+}
+
+.size-btn[aria-pressed="true"] {
+  background-color: var(--color-action);
+  border-color: var(--color-action);
+  color: var(--color-action-text);
+}
+
+.size-btn:disabled {
+  background-color: var(--color-surface);
+  color: var(--color-text-subtle);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.size-error {
+  font-size: var(--text-small-size);
+  color: var(--color-accent);
+}
+
+.size-error[hidden] {
+  display: none;
+}
+
+@keyframes size-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(calc(var(--space-2) * -1)); }
+  50% { transform: translateX(var(--space-2)); }
+  75% { transform: translateX(calc(var(--space-1) * -1)); }
+}
+
+.option-block.is-shake {
+  animation: size-shake var(--dur-base) var(--ease-out);
+}
+
+/* 6. Harakat tugmalari */
+.product-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.product-actions__cart {
+  flex: 1;
+}
+
+.product-actions__fav {
+  min-width: var(--control-height);
+  min-height: var(--control-height);
+  padding-inline: var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-btn);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.product-actions__fav:hover {
+  border-color: var(--color-text);
+}
+
+.product-actions__fav:active {
+  transform: scale(0.96);
+}
+
+.product-actions__fav[aria-pressed="true"] svg {
+  fill: var(--color-text);
+}
+
+.cart-feedback {
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-medium);
+  color: var(--color-success);
+}
+
+.cart-feedback[hidden] {
+  display: none;
+}
+
+/* 7. Tavsif va yetkazib berish */
+.product-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-top: var(--space-5);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.product-specs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+.product-delivery {
+  padding-top: var(--space-4);
+  border-top: var(--border-width) solid var(--color-border);
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+/* 8. Mobilda pastda yopishqoq "Savatga" paneli */
+.mobile-buy-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--gutter);
+  background-color: var(--color-bg);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.mobile-buy-bar__price {
+  font-weight: var(--weight-semibold);
+}
+
+.mobile-buy-bar .btn {
+  min-height: var(--touch-target);
+}
+
+@media (min-width: 1024px) {
+  .mobile-buy-bar {
+    display: none;
+  }
+}
+
+/* 9. O'lchamlar jadvali modali */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--gutter);
+  background-color: rgba(10, 10, 10, 0.45);
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: calc(var(--space-10) * 3.8);
+  background-color: var(--color-bg);
+  border-radius: var(--radius-media);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.modal-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-small-size);
+}
+
+.size-table th,
+.size-table td {
+  padding: var(--space-3) var(--space-2);
+  text-align: left;
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.size-table th {
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+}
+
+/* 10. O'xshash mahsulotlar */
+.related-section {
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5) var(--space-4);
+  margin-top: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .related-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-5);
+  }
+}

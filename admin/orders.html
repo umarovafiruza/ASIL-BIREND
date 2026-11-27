@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buyurtmalar — ASIL BRENT Admin</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="admin-topbar">
+      <div class="admin-topbar__left">
+        <a href="index.html" class="logo">ASIL BRENT</a>
+        <span class="admin-badge">Admin</span>
+      </div>
+      <a href="../index.html" class="btn btn--link">Saytni koʻrish</a>
+    </header>
+
+    <div class="admin-layout">
+      <aside class="admin-sidebar" aria-label="Admin menyu">
+        <a href="index.html" class="admin-nav__link">Dashboard</a>
+        <a href="products.html" class="admin-nav__link">Mahsulotlar</a>
+        <a href="product-edit.html" class="admin-nav__link">Mahsulot qoʻshish</a>
+        <a href="orders.html" class="admin-nav__link is-active" aria-current="page">Buyurtmalar</a>
+        <button type="button" class="admin-nav__link admin-nav__link--danger" data-admin-logout>Chiqish</button>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-header">
+          <h1>Buyurtmalar</h1>
+          <select class="admin-select" aria-label="Holat boʻyicha filtr" data-order-status-filter>
+            <option value="">Barcha holatlar</option>
+            <option value="yangi">Yangi</option>
+            <option value="tasdiqlandi">Tasdiqlandi</option>
+            <option value="yetkazilmoqda">Yetkazilmoqda</option>
+            <option value="yetkazildi">Yetkazildi</option>
+            <option value="bekor qilindi">Bekor qilindi</option>
+          </select>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom: var(--space-6);">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Mijoz</th>
+                <th>Sana</th>
+                <th>Summa</th>
+                <th>Holat</th>
+                <th>Tafsilot</th>
+              </tr>
+            </thead>
+            <tbody data-orders-body></tbody>
+          </table>
+        </div>
+
+        <section class="admin-section" data-order-detail hidden>
+          <h2>Buyurtma tafsiloti</h2>
+          <div data-order-detail-body></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="../js/admin/orders.js"></script>
+</body>
+</html>

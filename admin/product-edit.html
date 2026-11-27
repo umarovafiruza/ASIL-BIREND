@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahsulot qoʻshish / tahrirlash — ASIL BRENT Admin</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="admin-topbar">
+      <div class="admin-topbar__left">
+        <a href="index.html" class="logo">ASIL BRENT</a>
+        <span class="admin-badge">Admin</span>
+      </div>
+      <a href="../index.html" class="btn btn--link">Saytni koʻrish</a>
+    </header>
+
+    <div class="admin-layout">
+      <aside class="admin-sidebar" aria-label="Admin menyu">
+        <a href="index.html" class="admin-nav__link">Dashboard</a>
+        <a href="products.html" class="admin-nav__link">Mahsulotlar</a>
+        <a href="product-edit.html" class="admin-nav__link is-active" aria-current="page">Mahsulot qoʻshish</a>
+        <a href="orders.html" class="admin-nav__link">Buyurtmalar</a>
+        <button type="button" class="admin-nav__link admin-nav__link--danger" data-admin-logout>Chiqish</button>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-header">
+          <h1 data-edit-heading>Yangi mahsulot qoʻshish</h1>
+          <a href="products.html" class="btn btn--secondary">Roʻyxatga qaytish</a>
+        </div>
+
+        <form class="admin-form" data-product-form>
+          <div class="admin-form__grid admin-form__grid--two">
+            <div class="field">
+              <label for="prod-name" class="field__label">Model nomi</label>
+              <input id="prod-name" name="name" type="text" class="input" placeholder="Masalan: Air Court Low" required>
+            </div>
+            <div class="field">
+              <label for="prod-brand" class="field__label">Brend</label>
+              <input id="prod-brand" name="brand" type="text" class="input" placeholder="Masalan: Nike" required>
+            </div>
+          </div>
+
+          <div class="admin-form__grid admin-form__grid--two">
+            <div class="field">
+              <label for="prod-category" class="field__label">Toifa</label>
+              <select id="prod-category" name="category" class="input">
+                <option value="krossovka">Krossovkalar</option>
+                <option value="klassik">Klassik</option>
+                <option value="botinka">Botinkalar</option>
+                <option value="sandal">Sandallar</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="prod-price" class="field__label">Narx (soʻm)</label>
+              <input id="prod-price" name="price" type="number" min="1000" step="1000" class="input" placeholder="1250000" required>
+            </div>
+          </div>
+
+          <div class="admin-form__grid admin-form__grid--two">
+            <div class="field">
+              <label for="prod-old-price" class="field__label">Eski narx (chegirma boʻlsa)</label>
+              <input id="prod-old-price" name="oldPrice" type="number" min="0" step="1000" class="input" placeholder="Ixtiyoriy">
+            </div>
+            <div class="field">
+              <label for="prod-color-name" class="field__label">Rang nomi</label>
+              <input id="prod-color-name" name="colorName" type="text" class="input" value="Oq / Kulrang">
+            </div>
+          </div>
+
+          <div class="admin-form__grid admin-form__grid--two">
+            <div class="field">
+              <label for="prod-color-hex" class="field__label">Rang kodi (Hex)</label>
+              <input id="prod-color-hex" name="colorHex" type="text" class="input" value="#F3F3F2">
+            </div>
+            <div class="field">
+              <label for="prod-preset" class="field__label">Tayyor rasmdan tanlash</label>
+              <select id="prod-preset" class="input" data-image-preset>
+                <option value="">Tanlang...</option>
+                <option value="assets/images/shoe-sneaker-white.jpg">Oq krossovka</option>
+                <option value="assets/images/shoe-sneaker-black.jpg">Qora krossovka</option>
+                <option value="assets/images/shoe-classic-brown.jpg">Jigarrang klassik</option>
+                <option value="assets/images/shoe-boot-suede.jpg">Zamsh botinka</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="prod-image" class="field__label">Rasm manzili (URL yoki fayl yoʻli)</label>
+            <input id="prod-image" name="imageUrl" type="text" class="input" value="assets/images/shoe-sneaker-white.jpg" required>
+          </div>
+
+          <div class="field">
+            <label for="prod-desc" class="field__label">Tavsif</label>
+            <textarea id="prod-desc" name="description" class="textarea" placeholder="Mahsulot haqida qisqacha maʼlumot..."></textarea>
+          </div>
+
+          <div class="field">
+            <span class="field__label">Oʻlchamlar va ombor soni</span>
+            <div class="sizes-stock-grid" data-sizes-inputs></div>
+          </div>
+
+          <div class="checkbox-row">
+            <label class="checkbox-label">
+              <input type="checkbox" name="isActive" checked>
+              <span>Saytda faol (koʻrinadi)</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="tagYangi" checked>
+              <span>Yangi</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="tagMashhur">
+              <span>Mashhur</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="tagSale">
+              <span>Sale</span>
+            </label>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn--primary">Saqlash</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="../js/admin/product-edit.js"></script>
+</body>
+</html>

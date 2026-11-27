@@ -1,0 +1,621 @@
+/* ==========================================================================
+   Components CSS — Header, Footer, Tugmalar, Inputlar va Breadcrumb.
+   Barcha qiymatlar tokens.css dan olinadi.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Tugmalar (Buttons)
+   -------------------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding-inline: var(--space-6);
+  border-radius: var(--radius-btn);
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn--primary {
+  background-color: var(--color-action);
+  color: var(--color-action-text);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-action-hover);
+}
+
+.btn--secondary {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.btn--link {
+  min-height: var(--touch-target);
+  padding-inline: 0;
+  border-radius: 0;
+  font-weight: var(--weight-medium);
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+
+.btn--link:hover {
+  color: var(--color-text-muted);
+}
+
+/* Ikonkali kichik tugmalar (Header uchun, kamida 44x44px) */
+.icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  border-radius: var(--radius-btn);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.icon-btn:hover {
+  background-color: var(--color-surface);
+}
+
+.icon-btn:active {
+  transform: scale(0.96);
+}
+
+.icon-btn__badge {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  min-width: var(--space-4);
+  height: var(--space-4);
+  padding-inline: var(--space-1);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-action);
+  color: var(--color-action-text);
+  font-size: var(--text-label-size);
+  font-weight: var(--weight-semibold);
+  line-height: var(--space-4);
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   2. Formalar va Inputlar
+   -------------------------------------------------------------------------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.field__label {
+  font-size: var(--text-small-size);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+}
+
+.input {
+  width: 100%;
+  height: var(--control-height);
+  padding-inline: var(--space-4);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-ui);
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+
+.input::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.input:focus {
+  outline: none;
+  background-color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+.input--error {
+  border-color: var(--color-accent);
+}
+
+.field__error {
+  font-size: var(--text-small-size);
+  color: var(--color-accent);
+}
+
+/* --------------------------------------------------------------------------
+   3. Breadcrumb (Yo'l-yo'riq)
+   -------------------------------------------------------------------------- */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+.breadcrumb__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.breadcrumb__link {
+  min-height: var(--touch-target);
+  display: inline-flex;
+  align-items: center;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.breadcrumb__link:hover {
+  color: var(--color-text);
+}
+
+.breadcrumb__sep {
+  color: var(--color-text-subtle);
+}
+
+.breadcrumb__current {
+  color: var(--color-text);
+  font-weight: var(--weight-medium);
+}
+
+/* --------------------------------------------------------------------------
+   4. Header
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background-color: var(--color-bg);
+  border-bottom: var(--border-width) solid var(--color-border);
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+/* Pastga skroll qilinganda yengil yashirinish */
+.site-header.is-hidden {
+  transform: translateY(-100%);
+}
+
+.site-header__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-3);
+}
+
+/* Wordmark logo */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  font-size: var(--text-h3-size);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--text-h1-ls);
+}
+
+/* Desktop qidiruv paneli (mobilda yashirin) */
+.header-search {
+  display: none;
+}
+
+.header-search__form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.header-search__input {
+  width: 100%;
+  height: var(--touch-target);
+  padding-left: var(--space-7);
+  padding-right: var(--space-4);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-btn);
+  font-size: var(--text-small-size);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out);
+}
+
+.header-search__input::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.header-search__input:focus {
+  outline: none;
+  background-color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+.header-search__icon {
+  position: absolute;
+  left: var(--space-4);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.header-actions__desktop-fav {
+  display: none;
+}
+
+/* Pastki toifalar menyusi (mobilda yashirin) */
+.header-nav {
+  display: none;
+}
+
+/* Mobil qidiruv paneli */
+.mobile-search {
+  padding-bottom: var(--space-3);
+}
+
+.mobile-search[hidden] {
+  display: none;
+}
+
+/* Desktop header (1024px+) */
+@media (min-width: 1024px) {
+  .site-header__top {
+    padding-block: var(--space-4);
+  }
+
+  .header-search {
+    display: block;
+    flex: 1;
+    max-width: calc(var(--space-10) * 3);
+  }
+
+  .header-actions__mobile-search,
+  .header-actions__burger {
+    display: none;
+  }
+
+  .header-actions__desktop-fav {
+    display: inline-flex;
+  }
+
+  .header-nav {
+    display: block;
+    border-top: var(--border-width) solid var(--color-border);
+  }
+
+  .header-nav__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+  }
+
+  .header-nav__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--touch-target);
+    font-size: var(--text-small-size);
+    font-weight: var(--weight-medium);
+    transition: color var(--dur-fast) var(--ease-out);
+  }
+
+  .header-nav__link:hover {
+    color: var(--color-text-muted);
+  }
+
+  .header-nav__link--sale {
+    color: var(--color-accent);
+  }
+
+  .header-nav__link--sale:hover {
+    color: var(--color-accent);
+    opacity: 0.8;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Mobil to'liq ekranli menyu (Drawer)
+   -------------------------------------------------------------------------- */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  padding: var(--space-3) var(--gutter) var(--space-6);
+  overflow-y: auto;
+  opacity: 0;
+  transform: translateY(calc(var(--space-4) * -1));
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+}
+
+.mobile-menu[hidden] {
+  display: none;
+}
+
+.mobile-menu.is-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-4);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.mobile-menu__list {
+  display: flex;
+  flex-direction: column;
+  padding-block: var(--space-4);
+}
+
+.mobile-menu__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--control-height);
+  font-size: var(--text-h3-size);
+  font-weight: var(--weight-medium);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.mobile-menu__link--sale {
+  color: var(--color-accent);
+}
+
+.mobile-menu__footer {
+  margin-top: auto;
+  padding-top: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* --------------------------------------------------------------------------
+   6. Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  background-color: var(--color-surface);
+  border-top: var(--border-width) solid var(--color-border);
+  padding-block: var(--space-8) var(--space-6);
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.site-footer__heading {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.site-footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.site-footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  font-size: var(--text-small-size);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.site-footer__link:hover {
+  color: var(--color-text-muted);
+}
+
+.site-footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+  border-top: var(--border-width) solid var(--color-border);
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+.site-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .site-footer__grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: var(--space-7);
+  }
+
+  .site-footer__bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   7. Mahsulot kartasi (Product Card)
+   Qoida: soya yo'q, ramka yo'q, gradient yo'q. Faqat rasm va matn.
+   -------------------------------------------------------------------------- */
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-surface-media);
+  border-radius: var(--radius-media);
+  overflow: hidden;
+}
+
+.product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-media) var(--ease-out);
+}
+
+.product-card:hover .product-card__img {
+  transform: scale(1.04);
+}
+
+.product-card__badge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-ui);
+  background-color: var(--color-bg);
+  color: var(--color-accent);
+  font-size: var(--text-label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--text-label-ls);
+  text-transform: uppercase;
+}
+
+.product-card__fav {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition:
+    opacity var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.product-card__fav:active {
+  transform: scale(0.94);
+}
+
+.product-card__fav[aria-pressed="true"] svg {
+  fill: var(--color-text);
+}
+
+/* Desktopda sevimli tugmasi hover yoki fokusda ko'rinadi */
+@media (hover: hover) {
+  .product-card__fav {
+    opacity: 0;
+  }
+
+  .product-card:hover .product-card__fav,
+  .product-card:focus-within .product-card__fav,
+  .product-card__fav[aria-pressed="true"] {
+    opacity: 1;
+  }
+}
+
+.product-card__link {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-top: var(--space-3);
+}
+
+.product-card__title {
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+}
+
+.product-card__meta {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+}
+
+.product-card__prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.product-card__price {
+  font-size: var(--text-body-size);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+}
+
+.product-card__old-price {
+  font-size: var(--text-small-size);
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+/* --------------------------------------------------------------------------
+   8. Sahifa kirish va skroll animatsiyalari (faqat transform va opacity)
+   -------------------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(var(--space-5));
+  transition:
+    opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

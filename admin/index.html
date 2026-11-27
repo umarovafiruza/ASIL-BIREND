@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — ASIL BRENT Admin</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="admin-topbar">
+      <div class="admin-topbar__left">
+        <a href="index.html" class="logo">ASIL BRENT</a>
+        <span class="admin-badge">Admin</span>
+      </div>
+      <a href="../index.html" class="btn btn--link">Saytni koʻrish</a>
+    </header>
+
+    <div class="admin-layout">
+      <aside class="admin-sidebar" aria-label="Admin menyu">
+        <a href="index.html" class="admin-nav__link is-active" aria-current="page">Dashboard</a>
+        <a href="products.html" class="admin-nav__link">Mahsulotlar</a>
+        <a href="product-edit.html" class="admin-nav__link">Mahsulot qoʻshish</a>
+        <a href="orders.html" class="admin-nav__link">Buyurtmalar</a>
+        <button type="button" class="admin-nav__link admin-nav__link--danger" data-admin-logout>Chiqish</button>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-header">
+          <h1>Dashboard</h1>
+          <a href="product-edit.html" class="btn btn--primary">Yangi mahsulot</a>
+        </div>
+
+        <section class="stats-grid" aria-label="Asosiy koʻrsatkichlar">
+          <div class="stat-card">
+            <span class="text-label text-muted">Bugungi buyurtmalar</span>
+            <span class="stat-card__value" data-stat-today>0</span>
+          </div>
+          <div class="stat-card">
+            <span class="text-label text-muted">Yangi buyurtmalar</span>
+            <span class="stat-card__value" data-stat-new>0</span>
+          </div>
+          <div class="stat-card">
+            <span class="text-label text-muted">Jami savdo</span>
+            <span class="stat-card__value" data-stat-sales>0 soʻm</span>
+          </div>
+          <div class="stat-card">
+            <span class="text-label text-muted">Kam qolgan modellar</span>
+            <span class="stat-card__value" data-stat-low>0</span>
+          </div>
+        </section>
+
+        <section class="admin-section">
+          <h2>Omborda kam qolgan mahsulotlar</h2>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Mahsulot</th>
+                  <th>Kam qolgan oʻlchamlar</th>
+                  <th>Amal</th>
+                </tr>
+              </thead>
+              <tbody data-low-stock-body></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section">
+          <div class="admin-header" style="margin-bottom: 0;">
+            <h2>Soʻnggi buyurtmalar</h2>
+            <a href="orders.html" class="btn btn--link">Barchasi</a>
+          </div>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Mijoz</th>
+                  <th>Summa</th>
+                  <th>Holat</th>
+                </tr>
+              </thead>
+              <tbody data-recent-orders-body></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="../js/admin/dashboard.js"></script>
+</body>
+</html>

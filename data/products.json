@@ -1,0 +1,218 @@
+[
+  {
+    "id": "p_001",
+    "slug": "air-court-low-white",
+    "name": "Air Court Low",
+    "brand": "Nike",
+    "category": "krossovka",
+    "price": 1250000,
+    "oldPrice": null,
+    "description": "Kundalik kiyish uchun moʻljallangan, yumshoq tabiiy charmdan ishlangan klassik past krossovka.",
+    "colors": [
+      {
+        "name": "Oq / Och kulrang",
+        "hex": "#F3F3F2",
+        "images": ["assets/images/shoe-sneaker-white.jpg"]
+      },
+      {
+        "name": "Qora / Sutrang",
+        "hex": "#1A1A1A",
+        "images": ["assets/images/shoe-sneaker-black.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 4 },
+      { "size": "41", "stock": 6 },
+      { "size": "42", "stock": 5 },
+      { "size": "43", "stock": 0 },
+      { "size": "44", "stock": 3 }
+    ],
+    "tags": ["yangi", "mashhur"],
+    "isActive": true,
+    "createdAt": "2026-11-25"
+  },
+  {
+    "id": "p_002",
+    "slug": "monolith-leather-black",
+    "name": "Monolith Leather",
+    "brand": "Adidas",
+    "category": "krossovka",
+    "price": 1090000,
+    "oldPrice": 1350000,
+    "description": "Qora charm va yengil taglik uygʻunligidagi zamonaviy shahar krossovkasi.",
+    "colors": [
+      {
+        "name": "Qora",
+        "hex": "#0A0A0A",
+        "images": ["assets/images/shoe-sneaker-black.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 2 },
+      { "size": "41", "stock": 4 },
+      { "size": "42", "stock": 7 },
+      { "size": "43", "stock": 3 },
+      { "size": "44", "stock": 0 }
+    ],
+    "tags": ["sale", "mashhur"],
+    "isActive": true,
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "p_003",
+    "slug": "milano-derby-brown",
+    "name": "Milano Derby",
+    "brand": "Clarks",
+    "category": "klassik",
+    "price": 1480000,
+    "oldPrice": null,
+    "description": "Ishbilarmon uchrashuvlar va rasmiy marosimlar uchun jilo berilgan toʻq jigarrang charm tufli.",
+    "colors": [
+      {
+        "name": "Toʻq jigarrang",
+        "hex": "#4E3222",
+        "images": ["assets/images/shoe-classic-brown.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 3 },
+      { "size": "41", "stock": 5 },
+      { "size": "42", "stock": 4 },
+      { "size": "43", "stock": 2 },
+      { "size": "44", "stock": 1 }
+    ],
+    "tags": ["yangi", "mashhur"],
+    "isActive": true,
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "p_004",
+    "slug": "sahara-chelsea-suede",
+    "name": "Sahara Chelsea",
+    "brand": "Timberland",
+    "category": "botinka",
+    "price": 1650000,
+    "oldPrice": null,
+    "description": "Qumrang zamshdan tikilgan, yon qismi elastik qoʻshimchali kuzgi-bahorgi chelsi botinka.",
+    "colors": [
+      {
+        "name": "Qumrang",
+        "hex": "#C2A98A",
+        "images": ["assets/images/shoe-boot-suede.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 2 },
+      { "size": "41", "stock": 3 },
+      { "size": "42", "stock": 5 },
+      { "size": "43", "stock": 4 },
+      { "size": "44", "stock": 2 }
+    ],
+    "tags": ["yangi", "mashhur"],
+    "isActive": true,
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "p_005",
+    "slug": "urban-runner-minimal",
+    "name": "Urban Runner",
+    "brand": "New Balance",
+    "category": "krossovka",
+    "price": 980000,
+    "oldPrice": 1180000,
+    "description": "Uzoq yurishlar uchun qulay, nafas oluvchi va yengil taglikka ega kundalik model.",
+    "colors": [
+      {
+        "name": "Oq",
+        "hex": "#F3F3F2",
+        "images": ["assets/images/shoe-sneaker-white.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 5 },
+      { "size": "41", "stock": 6 },
+      { "size": "42", "stock": 2 },
+      { "size": "43", "stock": 4 }
+    ],
+    "tags": ["sale", "yangi"],
+    "isActive": true,
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "p_006",
+    "slug": "oxford-classic-reserve",
+    "name": "Oxford Reserve",
+    "brand": "Ecco",
+    "category": "klassik",
+    "price": 1320000,
+    "oldPrice": 1590000,
+    "description": "Anatomik ichki taglikka ega yumshoq charm klassik oyoq kiyim.",
+    "colors": [
+      {
+        "name": "Jigarrang",
+        "hex": "#5C3A28",
+        "images": ["assets/images/shoe-classic-brown.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "41", "stock": 4 },
+      { "size": "42", "stock": 5 },
+      { "size": "43", "stock": 3 }
+    ],
+    "tags": ["sale"],
+    "isActive": true,
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "p_007",
+    "slug": "nordic-chelsea-pro",
+    "name": "Nordic Chelsea",
+    "brand": "Dr. Martens",
+    "category": "botinka",
+    "price": 1790000,
+    "oldPrice": null,
+    "description": "Mustahkam tikilgan taglik va namlikka chidamli yuqori qismga ega botinka.",
+    "colors": [
+      {
+        "name": "Qumrang",
+        "hex": "#C2A98A",
+        "images": ["assets/images/shoe-boot-suede.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 3 },
+      { "size": "41", "stock": 2 },
+      { "size": "42", "stock": 4 },
+      { "size": "43", "stock": 2 }
+    ],
+    "tags": ["mashhur"],
+    "isActive": true,
+    "createdAt": "2026-11-15"
+  },
+  {
+    "id": "p_008",
+    "slug": "riviera-leather-sandal",
+    "name": "Riviera Slide",
+    "brand": "Birkenstock",
+    "category": "sandal",
+    "price": 690000,
+    "oldPrice": null,
+    "description": "Yozgi mavsum uchun tabiiy charm va ortopedik taglikli yengil sandal.",
+    "colors": [
+      {
+        "name": "Qora",
+        "hex": "#1A1A1A",
+        "images": ["assets/images/shoe-sneaker-black.jpg"]
+      }
+    ],
+    "sizes": [
+      { "size": "40", "stock": 6 },
+      { "size": "41", "stock": 5 },
+      { "size": "42", "stock": 4 },
+      { "size": "43", "stock": 3 }
+    ],
+    "tags": ["yangi"],
+    "isActive": true,
+    "createdAt": "2026-11-14"
+  }
+]
