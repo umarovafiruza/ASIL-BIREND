@@ -8,11 +8,13 @@ import {
   getCart,
   getProducts,
   saveOrder,
+  validatePromoCode,
 } from './utils.js';
 
 const DELIVERY_FEE = 30000;
 let productMap = new Map();
 let subtotal = 0;
+let appliedPromo = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
   await loadProducts();
@@ -44,6 +46,7 @@ function initCheckout() {
 
   renderMiniSummary(cart);
   bindDeliveryToggle();
+  bindPromoCode();
   updateTotals();
 
   const form = document.querySelector('[data-checkout-form]');
@@ -94,10 +97,49 @@ function bindDeliveryToggle() {
   });
 }
 
+function bindPromoCode() {
+  const input = document.querySelector('[data-promo-input]');
+  const btn = document.querySelector('[data-promo-apply]');
+  const msgEl = document.querySelector('[data-promo-msg]');
+  if (!input || !btn || !msgEl) return;
+
+  btn.addEventListener('click', () => {
+    const res = validatePromoCode(input.value, subtotal);
+    msgEl.hidden = false;
+    if (!res.ok) {
+      appliedPromo = null;
+      msgEl.textContent = res.error;
+      msgEl.style.color = 'var(--color-accent)';
+      updateTotals();
+      return;
+    }
+
+    appliedPromo = res;
+    msgEl.textContent = `Qoʻllandi: ${res.label}`;
+    msgEl.style.color = 'var(--color-success)';
+    updateTotals();
+  });
+}
+
 function updateTotals() {
   const deliveryMethod = getSelectedDelivery();
   const deliveryCost = deliveryMethod === 'kuryer' ? DELIVERY_FEE : 0;
-  const total = subtotal + deliveryCost;
+  const discount = appliedPromo ? appliedPromo.discount : 0;
+  const total = Math.max(0, subtotal - discount + deliveryCost);
+
+  const promoRow = document.querySelector('[data-promo-row]');
+  const promoCodeEl = document.querySelector('[data-promo-code-label]');
+  const discountEl = document.querySelector('[data-checkout-discount]');
+
+  if (promoRow && promoCodeEl && discountEl) {
+    if (discount > 0 && appliedPromo) {
+      promoRow.hidden = false;
+      promoCodeEl.textContent = appliedPromo.code;
+      discountEl.textContent = `−${formatPrice(discount)}`;
+    } else {
+      promoRow.hidden = true;
+    }
+  }
 
   document.querySelector('[data-checkout-delivery]').textContent =
     deliveryCost > 0 ? formatPrice(deliveryCost) : 'Bepul';
@@ -164,6 +206,7 @@ function handleCheckoutSubmit(event, cart) {
   if (!isValid) return;
 
   const deliveryPrice = deliveryMethod === 'kuryer' ? DELIVERY_FEE : 0;
+  const discount = appliedPromo ? appliedPromo.discount : 0;
   const order = saveOrder({
     customer: {
       name,
@@ -173,7 +216,9 @@ function handleCheckoutSubmit(event, cart) {
     items: cart,
     delivery: { method: deliveryMethod, price: deliveryPrice },
     payment: { method: paymentMethod },
-    total: subtotal + deliveryPrice,
+    promoCode: appliedPromo ? appliedPromo.code : null,
+    discount,
+    total: Math.max(0, subtotal - discount + deliveryPrice),
   });
 
   clearCart();

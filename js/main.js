@@ -6,6 +6,7 @@
    ========================================================================== */
 
 import { updateCartBadge, getCurrentUser } from './utils.js';
+import { initLanguageSwitcher } from './i18n.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
@@ -13,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
   updateCartBadge();
   syncAuthLinks();
+  initLanguageSwitcher();
 });
 
 /**

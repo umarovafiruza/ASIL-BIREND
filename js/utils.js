@@ -15,7 +15,16 @@ const ORDERS_KEY = 'nom_orders';
 const USER_KEY = 'nom_user';
 const USERS_KEY = 'nom_users';
 const PRODUCTS_KEY = 'nom_products';
+const PRODUCTS_VER_KEY = 'nom_products_v';
+const PRODUCTS_VERSION = '2';
 const ADMIN_AUTH_KEY = 'nom_admin_auth';
+const REVIEWS_KEY = 'nom_reviews';
+
+const PROMO_CODES = {
+  ASIL10: { type: 'percent', value: 10, label: '10% chegirma' },
+  BRENT15: { type: 'percent', value: 15, label: '15% chegirma' },
+  YANGI50: { type: 'fixed', value: 50000, label: '50 000 soʻm chegirma' },
+};
 
 export const ORDER_STATUS_LABELS = {
   yangi: 'Yangi',
@@ -277,7 +286,7 @@ export function getCurrentUser() {
   }
 }
 
-function getRegisteredUsers() {
+export function getRegisteredUsers() {
   try {
     const raw = localStorage.getItem(USERS_KEY);
     return raw ? JSON.parse(raw) : [];
@@ -377,8 +386,9 @@ export function updateUserProfile(updates) {
  */
 export async function getProducts(jsonUrl = 'data/products.json') {
   try {
+    const ver = localStorage.getItem(PRODUCTS_VER_KEY);
     const raw = localStorage.getItem(PRODUCTS_KEY);
-    if (raw) {
+    if (ver === PRODUCTS_VERSION && raw) {
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed) && parsed.length) return parsed;
     }
@@ -398,6 +408,7 @@ export async function getProducts(jsonUrl = 'data/products.json') {
  */
 export function saveProducts(products) {
   localStorage.setItem(PRODUCTS_KEY, JSON.stringify(products));
+  localStorage.setItem(PRODUCTS_VER_KEY, PRODUCTS_VERSION);
 }
 
 /**
@@ -429,4 +440,74 @@ export function loginAdmin(username, password) {
 
 export function logoutAdmin() {
   localStorage.removeItem(ADMIN_AUTH_KEY);
+}
+
+/* ==========================================================================
+   V2: Promokodlar va Mahsulot sharhlari
+   ========================================================================== */
+
+/**
+ * Promokodni tekshiradi va chegirma summasini hisoblaydi.
+ */
+export function validatePromoCode(code, subtotal) {
+  const normalized = String(code || '').trim().toUpperCase();
+  const promo = PROMO_CODES[normalized];
+  if (!promo) {
+    return { ok: false, discount: 0, error: 'Promokod topilmadi (namuna: ASIL10, YANGI50).' };
+  }
+
+  const discount =
+    promo.type === 'percent'
+      ? Math.round((subtotal * promo.value) / 100)
+      : Math.min(subtotal, promo.value);
+
+  return { ok: true, code: normalized, discount, label: promo.label };
+}
+
+/**
+ * Mahsulot sharhlarini localStorage'dan oladi.
+ */
+export function getProductReviews(productId) {
+  try {
+    const raw = localStorage.getItem(REVIEWS_KEY);
+    const all = raw ? JSON.parse(raw) : {};
+    if (!all.p_001) {
+      all.p_001 = [
+        {
+          id: 'r_seed_1',
+          author: 'Jamshid',
+          rating: 5,
+          text: 'Oʻlchami aniq tushdi, charmi juda yumshoq ekan. Tavsiya qilaman.',
+          createdAt: '2026-11-26',
+        },
+      ];
+    }
+    return all[productId] || [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Yangi sharh qo'shadi va yangilangan ro'yxatni qaytaradi.
+ */
+export function addProductReview(productId, { author, rating, text }) {
+  let all = {};
+  try {
+    const raw = localStorage.getItem(REVIEWS_KEY);
+    all = raw ? JSON.parse(raw) : {};
+  } catch {
+    all = {};
+  }
+  const list = all[productId] || getProductReviews(productId);
+  list.unshift({
+    id: `r_${Date.now()}`,
+    author: author.trim(),
+    rating: Number(rating),
+    text: text.trim(),
+    createdAt: new Date().toISOString().slice(0, 10),
+  });
+  all[productId] = list;
+  localStorage.setItem(REVIEWS_KEY, JSON.stringify(all));
+  return list;
 }

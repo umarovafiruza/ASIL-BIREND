@@ -4,10 +4,12 @@
 
 import {
   CATEGORY_LABELS,
+  addProductReview,
   addToCart,
   createProductCard,
   formatPrice,
   getFavorites,
+  getProductReviews,
   getProducts,
   initScrollReveal,
   toggleFavorite,
@@ -48,6 +50,7 @@ async function loadProductPage() {
     renderColors(currentProduct.colors);
     renderSizes(currentProduct.sizes);
     bindActionButtons(currentProduct);
+    renderReviews(currentProduct.id);
     renderRelatedProducts(activeProducts, currentProduct);
   } catch (error) {
     console.error('Mahsulot sahifasini yuklashda xatolik:', error);
@@ -364,4 +367,69 @@ function renderRelatedProducts(allProducts, current) {
   });
 
   initScrollReveal();
+}
+
+/**
+ * Mahsulot sharhlari va baholarini chizadi hamda yangi sharh formasini bog'laydi.
+ */
+function renderReviews(productId) {
+  const section = document.querySelector('[data-reviews-section]');
+  const listEl = document.querySelector('[data-reviews-list]');
+  const summaryEl = document.querySelector('[data-reviews-summary]');
+  const form = document.querySelector('[data-review-form]');
+
+  if (!section || !listEl || !summaryEl) return;
+  section.hidden = false;
+
+  function drawList(reviews) {
+    listEl.innerHTML = '';
+    if (!reviews.length) {
+      summaryEl.textContent = 'Hozircha sharhlar yoʻq. Birinchi boʻlib fikr bildiring.';
+      listEl.innerHTML = '<p class="text-small text-muted">Sharhlar mavjud emas.</p>';
+      return;
+    }
+
+    const avg = (
+      reviews.reduce((sum, r) => sum + (Number(r.rating) || 5), 0) / reviews.length
+    ).toFixed(1);
+    summaryEl.textContent = `Oʻrtacha baho: ${avg} / 5 (${reviews.length} ta sharh)`;
+
+    reviews.forEach((rev) => {
+      const card = document.createElement('article');
+      card.className = 'review-card';
+      card.innerHTML = `
+        <div class="review-card__top">
+          <strong>${escapeHtml(rev.author)}</strong>
+          <span class="review-card__rating">${rev.rating} / 5</span>
+        </div>
+        <p class="text-small">${escapeHtml(rev.text)}</p>
+        <span class="text-small text-muted">${rev.createdAt || ''}</span>
+      `;
+      listEl.appendChild(card);
+    });
+  }
+
+  drawList(getProductReviews(productId));
+
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const author = form.author.value.trim();
+      const rating = form.rating.value;
+      const text = form.text.value.trim();
+      if (author.length < 2 || text.length < 3) return;
+
+      const updated = addProductReview(productId, { author, rating, text });
+      form.reset();
+      drawList(updated);
+    });
+  }
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
 }

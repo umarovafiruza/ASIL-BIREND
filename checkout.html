@@ -237,10 +237,23 @@
 
           <div class="checkout-mini-list" data-checkout-items></div>
 
+          <div class="promo-box">
+            <label for="promo-input" class="field__label">Promokod (ixtiyoriy)</label>
+            <div class="promo-box__row">
+              <input id="promo-input" type="text" class="input" placeholder="ASIL10 yoki YANGI50" data-promo-input>
+              <button type="button" class="btn btn--secondary" data-promo-apply>Qoʻllash</button>
+            </div>
+            <span class="field__error" data-promo-msg hidden></span>
+          </div>
+
           <div class="summary-rows">
             <div class="summary-row">
               <span class="text-muted">Mahsulotlar</span>
               <span data-checkout-subtotal>0 soʻm</span>
+            </div>
+            <div class="summary-row" data-promo-row hidden>
+              <span class="text-muted">Chegirma (<span data-promo-code-label></span>)</span>
+              <span class="text-accent" data-checkout-discount>−0 soʻm</span>
             </div>
             <div class="summary-row">
               <span class="text-muted">Yetkazib berish</span>

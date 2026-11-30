@@ -1,218 +1,2225 @@
 [
-  {
-    "id": "p_001",
-    "slug": "air-court-low-white",
-    "name": "Air Court Low",
-    "brand": "Nike",
-    "category": "krossovka",
-    "price": 1250000,
-    "oldPrice": null,
-    "description": "Kundalik kiyish uchun moʻljallangan, yumshoq tabiiy charmdan ishlangan klassik past krossovka.",
-    "colors": [
-      {
-        "name": "Oq / Och kulrang",
-        "hex": "#F3F3F2",
-        "images": ["assets/images/shoe-sneaker-white.jpg"]
-      },
-      {
-        "name": "Qora / Sutrang",
-        "hex": "#1A1A1A",
-        "images": ["assets/images/shoe-sneaker-black.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 4 },
-      { "size": "41", "stock": 6 },
-      { "size": "42", "stock": 5 },
-      { "size": "43", "stock": 0 },
-      { "size": "44", "stock": 3 }
-    ],
-    "tags": ["yangi", "mashhur"],
-    "isActive": true,
-    "createdAt": "2026-11-25"
-  },
-  {
-    "id": "p_002",
-    "slug": "monolith-leather-black",
-    "name": "Monolith Leather",
-    "brand": "Adidas",
-    "category": "krossovka",
-    "price": 1090000,
-    "oldPrice": 1350000,
-    "description": "Qora charm va yengil taglik uygʻunligidagi zamonaviy shahar krossovkasi.",
-    "colors": [
-      {
-        "name": "Qora",
-        "hex": "#0A0A0A",
-        "images": ["assets/images/shoe-sneaker-black.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 2 },
-      { "size": "41", "stock": 4 },
-      { "size": "42", "stock": 7 },
-      { "size": "43", "stock": 3 },
-      { "size": "44", "stock": 0 }
-    ],
-    "tags": ["sale", "mashhur"],
-    "isActive": true,
-    "createdAt": "2026-11-22"
-  },
-  {
-    "id": "p_003",
-    "slug": "milano-derby-brown",
-    "name": "Milano Derby",
-    "brand": "Clarks",
-    "category": "klassik",
-    "price": 1480000,
-    "oldPrice": null,
-    "description": "Ishbilarmon uchrashuvlar va rasmiy marosimlar uchun jilo berilgan toʻq jigarrang charm tufli.",
-    "colors": [
-      {
-        "name": "Toʻq jigarrang",
-        "hex": "#4E3222",
-        "images": ["assets/images/shoe-classic-brown.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 3 },
-      { "size": "41", "stock": 5 },
-      { "size": "42", "stock": 4 },
-      { "size": "43", "stock": 2 },
-      { "size": "44", "stock": 1 }
-    ],
-    "tags": ["yangi", "mashhur"],
-    "isActive": true,
-    "createdAt": "2026-11-24"
-  },
-  {
-    "id": "p_004",
-    "slug": "sahara-chelsea-suede",
-    "name": "Sahara Chelsea",
-    "brand": "Timberland",
-    "category": "botinka",
-    "price": 1650000,
-    "oldPrice": null,
-    "description": "Qumrang zamshdan tikilgan, yon qismi elastik qoʻshimchali kuzgi-bahorgi chelsi botinka.",
-    "colors": [
-      {
-        "name": "Qumrang",
-        "hex": "#C2A98A",
-        "images": ["assets/images/shoe-boot-suede.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 2 },
-      { "size": "41", "stock": 3 },
-      { "size": "42", "stock": 5 },
-      { "size": "43", "stock": 4 },
-      { "size": "44", "stock": 2 }
-    ],
-    "tags": ["yangi", "mashhur"],
-    "isActive": true,
-    "createdAt": "2026-11-23"
-  },
-  {
-    "id": "p_005",
-    "slug": "urban-runner-minimal",
-    "name": "Urban Runner",
-    "brand": "New Balance",
-    "category": "krossovka",
-    "price": 980000,
-    "oldPrice": 1180000,
-    "description": "Uzoq yurishlar uchun qulay, nafas oluvchi va yengil taglikka ega kundalik model.",
-    "colors": [
-      {
-        "name": "Oq",
-        "hex": "#F3F3F2",
-        "images": ["assets/images/shoe-sneaker-white.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 5 },
-      { "size": "41", "stock": 6 },
-      { "size": "42", "stock": 2 },
-      { "size": "43", "stock": 4 }
-    ],
-    "tags": ["sale", "yangi"],
-    "isActive": true,
-    "createdAt": "2026-11-20"
-  },
-  {
-    "id": "p_006",
-    "slug": "oxford-classic-reserve",
-    "name": "Oxford Reserve",
-    "brand": "Ecco",
-    "category": "klassik",
-    "price": 1320000,
-    "oldPrice": 1590000,
-    "description": "Anatomik ichki taglikka ega yumshoq charm klassik oyoq kiyim.",
-    "colors": [
-      {
-        "name": "Jigarrang",
-        "hex": "#5C3A28",
-        "images": ["assets/images/shoe-classic-brown.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "41", "stock": 4 },
-      { "size": "42", "stock": 5 },
-      { "size": "43", "stock": 3 }
-    ],
-    "tags": ["sale"],
-    "isActive": true,
-    "createdAt": "2026-11-18"
-  },
-  {
-    "id": "p_007",
-    "slug": "nordic-chelsea-pro",
-    "name": "Nordic Chelsea",
-    "brand": "Dr. Martens",
-    "category": "botinka",
-    "price": 1790000,
-    "oldPrice": null,
-    "description": "Mustahkam tikilgan taglik va namlikka chidamli yuqori qismga ega botinka.",
-    "colors": [
-      {
-        "name": "Qumrang",
-        "hex": "#C2A98A",
-        "images": ["assets/images/shoe-boot-suede.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 3 },
-      { "size": "41", "stock": 2 },
-      { "size": "42", "stock": 4 },
-      { "size": "43", "stock": 2 }
-    ],
-    "tags": ["mashhur"],
-    "isActive": true,
-    "createdAt": "2026-11-15"
-  },
-  {
-    "id": "p_008",
-    "slug": "riviera-leather-sandal",
-    "name": "Riviera Slide",
-    "brand": "Birkenstock",
-    "category": "sandal",
-    "price": 690000,
-    "oldPrice": null,
-    "description": "Yozgi mavsum uchun tabiiy charm va ortopedik taglikli yengil sandal.",
-    "colors": [
-      {
-        "name": "Qora",
-        "hex": "#1A1A1A",
-        "images": ["assets/images/shoe-sneaker-black.jpg"]
-      }
-    ],
-    "sizes": [
-      { "size": "40", "stock": 6 },
-      { "size": "41", "stock": 5 },
-      { "size": "42", "stock": 4 },
-      { "size": "43", "stock": 3 }
-    ],
-    "tags": ["yangi"],
-    "isActive": true,
-    "createdAt": "2026-11-14"
-  }
+    {
+        "id":  "p_001",
+        "slug":  "air-court-low-white",
+        "name":  "Air Court Low",
+        "brand":  "Nike",
+        "category":  "krossovka",
+        "price":  1250000,
+        "oldPrice":  null,
+        "description":  "Kundalik kiyish uchun moʻljallangan, yumshoq tabiiy charmdan ishlangan klassik past krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Oq / Och kulrang",
+                           "hex":  "#F3F3F2",
+                           "images":  [
+                                          "assets/images/shoe-sneaker-white.jpg"
+                                      ]
+                       },
+                       {
+                           "name":  "Qora / Sutrang",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "assets/images/shoe-sneaker-black.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  0
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  3
+                      }
+                  ],
+        "tags":  [
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-25"
+    },
+    {
+        "id":  "p_002",
+        "slug":  "monolith-leather-black",
+        "name":  "Monolith Leather",
+        "brand":  "Adidas",
+        "category":  "krossovka",
+        "price":  1090000,
+        "oldPrice":  1350000,
+        "description":  "Qora charm va yengil taglik uygʻunligidagi zamonaviy shahar krossovkasi.",
+        "colors":  [
+                       {
+                           "name":  "Qora",
+                           "hex":  "#0A0A0A",
+                           "images":  [
+                                          "assets/images/shoe-sneaker-black.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  2
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  7
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  0
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-22"
+    },
+    {
+        "id":  "p_003",
+        "slug":  "milano-derby-brown",
+        "name":  "Milano Derby",
+        "brand":  "Clarks",
+        "category":  "klassik",
+        "price":  1480000,
+        "oldPrice":  null,
+        "description":  "Ishbilarmon uchrashuvlar va rasmiy marosimlar uchun jilo berilgan toʻq jigarrang charm tufli.",
+        "colors":  [
+                       {
+                           "name":  "Toʻq jigarrang",
+                           "hex":  "#4E3222",
+                           "images":  [
+                                          "assets/images/shoe-classic-brown.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  2
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  1
+                      }
+                  ],
+        "tags":  [
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-24"
+    },
+    {
+        "id":  "p_004",
+        "slug":  "sahara-chelsea-suede",
+        "name":  "Sahara Chelsea",
+        "brand":  "Timberland",
+        "category":  "botinka",
+        "price":  1650000,
+        "oldPrice":  null,
+        "description":  "Qumrang zamshdan tikilgan, yon qismi elastik qoʻshimchali kuzgi-bahorgi chelsi botinka.",
+        "colors":  [
+                       {
+                           "name":  "Qumrang",
+                           "hex":  "#C2A98A",
+                           "images":  [
+                                          "assets/images/shoe-boot-suede.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  2
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-23"
+    },
+    {
+        "id":  "p_005",
+        "slug":  "urban-runner-minimal",
+        "name":  "Urban Runner",
+        "brand":  "New Balance",
+        "category":  "krossovka",
+        "price":  980000,
+        "oldPrice":  1180000,
+        "description":  "Uzoq yurishlar uchun qulay, nafas oluvchi va yengil taglikka ega kundalik model.",
+        "colors":  [
+                       {
+                           "name":  "Oq",
+                           "hex":  "#F3F3F2",
+                           "images":  [
+                                          "assets/images/shoe-sneaker-white.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  2
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  4
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-20"
+    },
+    {
+        "id":  "p_006",
+        "slug":  "oxford-classic-reserve",
+        "name":  "Oxford Reserve",
+        "brand":  "Ecco",
+        "category":  "klassik",
+        "price":  1320000,
+        "oldPrice":  1590000,
+        "description":  "Anatomik ichki taglikka ega yumshoq charm klassik oyoq kiyim.",
+        "colors":  [
+                       {
+                           "name":  "Jigarrang",
+                           "hex":  "#5C3A28",
+                           "images":  [
+                                          "assets/images/shoe-classic-brown.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "41",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-18"
+    },
+    {
+        "id":  "p_007",
+        "slug":  "nordic-chelsea-pro",
+        "name":  "Nordic Chelsea",
+        "brand":  "Dr. Martens",
+        "category":  "botinka",
+        "price":  1790000,
+        "oldPrice":  null,
+        "description":  "Mustahkam tikilgan taglik va namlikka chidamli yuqori qismga ega botinka.",
+        "colors":  [
+                       {
+                           "name":  "Qumrang",
+                           "hex":  "#C2A98A",
+                           "images":  [
+                                          "assets/images/shoe-boot-suede.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  2
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-15"
+    },
+    {
+        "id":  "p_008",
+        "slug":  "riviera-leather-sandal",
+        "name":  "Riviera Slide",
+        "brand":  "Birkenstock",
+        "category":  "sandal",
+        "price":  690000,
+        "oldPrice":  null,
+        "description":  "Yozgi mavsum uchun tabiiy charm va ortopedik taglikli yengil sandal.",
+        "colors":  [
+                       {
+                           "name":  "Qora",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "assets/images/shoe-sneaker-black.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      }
+                  ],
+        "tags":  [
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-14"
+    },
+    {
+        "id":  "p_009",
+        "slug":  "sport-line-kuz-qish-bahor-krossovkasi-40-44-9",
+        "name":  "Kuz-qish-bahor krossovkasi 40-44",
+        "brand":  "Sport Line",
+        "category":  "krossovka",
+        "price":  99000,
+        "oldPrice":  259000,
+        "description":  "Sport Line brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dar61es7i0safppgq1kg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_010",
+        "slug":  "on-cloud-on-cloud-erkaklar-krossovkasi-10",
+        "name":  "On Cloud erkaklar krossovkasi",
+        "brand":  "On Cloud",
+        "category":  "krossovka",
+        "price":  139000,
+        "oldPrice":  399000,
+        "description":  "On Cloud brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbstde48jgjs73em0560/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_011",
+        "slug":  "urban-kundalik-erkaklar-krossovkasi-39-44-11",
+        "name":  "Kundalik erkaklar krossovkasi 39-44",
+        "brand":  "Urban",
+        "category":  "krossovka",
+        "price":  199990,
+        "oldPrice":  360000,
+        "description":  "Urban brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/db0fqq34kamtgrh56ri0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_012",
+        "slug":  "active-yengil-sport-krossovkasi-40-44-12",
+        "name":  "Yengil sport krossovkasi 40-44",
+        "brand":  "Active",
+        "category":  "krossovka",
+        "price":  149000,
+        "oldPrice":  599000,
+        "description":  "Active brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d5rl1u7iub393sddfk8g/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_013",
+        "slug":  "step-pro-termo-shnurli-kundalik-krossovka-13",
+        "name":  "Termo-shnurli kundalik krossovka",
+        "brand":  "Step Pro",
+        "category":  "krossovka",
+        "price":  99000,
+        "oldPrice":  319000,
+        "description":  "Step Pro brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/daij7h04u16t4d1qbms0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_014",
+        "slug":  "labuten-labuten-keda-krossovkasi-14",
+        "name":  "LABUTEN keda krossovkasi",
+        "brand":  "LABUTEN",
+        "category":  "krossovka",
+        "price":  79000,
+        "oldPrice":  520000,
+        "description":  "LABUTEN brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/db13uu34kamtgrh5bt30/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_015",
+        "slug":  "comfort-bog-ichsiz-slipon-krossovka-15",
+        "name":  "Bog\u0027ichsiz slipon krossovka",
+        "brand":  "Comfort",
+        "category":  "krossovka",
+        "price":  329900,
+        "oldPrice":  580000,
+        "description":  "Comfort brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dapcm9ah5m4nem28hu70/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_016",
+        "slug":  "street-zamonaviy-kundalik-kedalar-16",
+        "name":  "Zamonaviy kundalik kedalar",
+        "brand":  "Street",
+        "category":  "krossovka",
+        "price":  167310,
+        "oldPrice":  169000,
+        "description":  "Street brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dahtn7nvj3hq80c08k4g/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_017",
+        "slug":  "disher-stormhaven-qishki-mo-ynali-krossovka-17",
+        "name":  "StormHaven qishki mo\u0027ynali krossovka",
+        "brand":  "DISHER",
+        "category":  "krossovka",
+        "price":  187800,
+        "oldPrice":  299000,
+        "description":  "DISHER brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbcrhvb5mkts73e9pl4g/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_018",
+        "slug":  "campus-campus-kundalik-krossovka-18",
+        "name":  "Campus kundalik krossovka",
+        "brand":  "Campus",
+        "category":  "krossovka",
+        "price":  119000,
+        "oldPrice":  420000,
+        "description":  "Campus brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dadbdovac9cc164mvrcg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_019",
+        "slug":  "classic-fit-oq-mavsumiy-erkaklar-krossovkasi-19",
+        "name":  "Oq mavsumiy erkaklar krossovkasi",
+        "brand":  "Classic Fit",
+        "category":  "krossovka",
+        "price":  98010,
+        "oldPrice":  199000,
+        "description":  "Classic Fit brendidan kundalik kiyish uchun qulay va sifatli krossovka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/da8kvjfac9cc164kv7t0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_020",
+        "slug":  "milano-jigarrang-zamsh-qishki-tufli-20",
+        "name":  "Jigarrang zamsh qishki tufli",
+        "brand":  "Milano",
+        "category":  "klassik",
+        "price":  219000,
+        "oldPrice":  660000,
+        "description":  "Milano brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbrf1648jgjs73elftlg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_021",
+        "slug":  "salamander-tabiiy-charm-kundalik-tufli-21",
+        "name":  "Tabiiy charm kundalik tufli",
+        "brand":  "Salamander",
+        "category":  "klassik",
+        "price":  139000,
+        "oldPrice":  225000,
+        "description":  "Salamander brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d81gt9a1146tv06vjg60/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_022",
+        "slug":  "vento-poluklassik-erkaklar-poyabzali-22",
+        "name":  "Poluklassik erkaklar poyabzali",
+        "brand":  "Vento",
+        "category":  "klassik",
+        "price":  219000,
+        "oldPrice":  289000,
+        "description":  "Vento brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d9926ibsv8vsdeu89tug/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_023",
+        "slug":  "pegas-tabiiy-charm-klassik-tufli-39-46-23",
+        "name":  "Tabiiy charm klassik tufli 39-46",
+        "brand":  "PEGAS",
+        "category":  "klassik",
+        "price":  236610,
+        "oldPrice":  420000,
+        "description":  "PEGAS brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d9fp26i1146g73hut8pg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_024",
+        "slug":  "pegas-bog-ichsiz-charm-klassik-tufli-24",
+        "name":  "Bog\u0027ichsiz charm klassik tufli",
+        "brand":  "PEGAS",
+        "category":  "klassik",
+        "price":  239000,
+        "oldPrice":  439000,
+        "description":  "PEGAS brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d9fp7721146g73hutbmg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_025",
+        "slug":  "gent-tabiiy-charmdan-klassik-poyabzal-25",
+        "name":  "Tabiiy charmdan klassik poyabzal",
+        "brand":  "Gent",
+        "category":  "klassik",
+        "price":  276100,
+        "oldPrice":  645000,
+        "description":  "Gent brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d8vfgujsv8vnuj114skg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_026",
+        "slug":  "derby-ekocharm-klassik-derbi-tufli-26",
+        "name":  "Ekocharm klassik derbi tufli",
+        "brand":  "Derby",
+        "category":  "klassik",
+        "price":  179000,
+        "oldPrice":  555000,
+        "description":  "Derby brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d9nbub21146g73i2bmgg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_027",
+        "slug":  "moda-nafis-uslubdagi-klassik-tufli-38-45-27",
+        "name":  "Nafis uslubdagi klassik tufli 38-45",
+        "brand":  "Moda",
+        "category":  "klassik",
+        "price":  229000,
+        "oldPrice":  399000,
+        "description":  "Moda brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d95psp21146phmqio850/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_028",
+        "slug":  "uz-edgar-tabiiy-charm-klassik-kundalik-poyabzal-28",
+        "name":  "Tabiiy charm klassik kundalik poyabzal",
+        "brand":  "UZ EDGAR",
+        "category":  "klassik",
+        "price":  139900,
+        "oldPrice":  299000,
+        "description":  "UZ EDGAR brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbhied7eqvcc73bibui0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_029",
+        "slug":  "lofer-charm-klassik-loferlar-39-44-29",
+        "name":  "Charm klassik loferlar 39-44",
+        "brand":  "Lofer",
+        "category":  "klassik",
+        "price":  149900,
+        "oldPrice":  499000,
+        "description":  "Lofer brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/daif7i84u16t4d1q8u5g/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_030",
+        "slug":  "salamander-militari-uslubidagi-klassik-poyabzal-30",
+        "name":  "Militari uslubidagi klassik poyabzal",
+        "brand":  "Salamander",
+        "category":  "klassik",
+        "price":  149900,
+        "oldPrice":  174000,
+        "description":  "Salamander brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d8qfq6rsv8vnuj0v1fq0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_031",
+        "slug":  "toscana-klassik-erkaklar-loferlari-31",
+        "name":  "Klassik erkaklar loferlari",
+        "brand":  "Toscana",
+        "category":  "klassik",
+        "price":  149000,
+        "oldPrice":  550000,
+        "description":  "Toscana brendidan kundalik kiyish uchun qulay va sifatli klassik.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/da21cku1464l8lvms720/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_032",
+        "slug":  "winter-qishki-issiq-mo-ynali-botinka-32",
+        "name":  "Qishki issiq mo\u0027ynali botinka",
+        "brand":  "Winter",
+        "category":  "botinka",
+        "price":  59900,
+        "oldPrice":  99000,
+        "description":  "Winter brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dc1faponcjuc73eebum0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_033",
+        "slug":  "uggi-uggi-kundalik-qishki-botinka-39-44-33",
+        "name":  "Uggi kundalik qishki botinka 39-44",
+        "brand":  "Uggi",
+        "category":  "botinka",
+        "price":  125730,
+        "oldPrice":  250000,
+        "description":  "Uggi brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbc8a0u7vabc738ha1sg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_034",
+        "slug":  "nord-qishki-kalta-etiklar-34",
+        "name":  "Qishki kalta etiklar",
+        "brand":  "Nord",
+        "category":  "botinka",
+        "price":  119000,
+        "oldPrice":  199000,
+        "description":  "Nord brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbk0fd6pr5mc73fgst10/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_035",
+        "slug":  "trek-sport-va-kundalik-qishki-botinka-35",
+        "name":  "Sport va kundalik qishki botinka",
+        "brand":  "Trek",
+        "category":  "botinka",
+        "price":  109990,
+        "oldPrice":  349000,
+        "description":  "Trek brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbk0h16pr5mc73fgsta0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_036",
+        "slug":  "disher-terravolt-baland-qalin-taglikli-botinka-36",
+        "name":  "Terravolt baland qalin taglikli botinka",
+        "brand":  "DISHER",
+        "category":  "botinka",
+        "price":  179000,
+        "oldPrice":  299000,
+        "description":  "DISHER brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbg4s3jsr4js73ft0lkg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_037",
+        "slug":  "boreal-qo-nji-kalta-qishki-botinka-37",
+        "name":  "Qo\u0027nji kalta qishki botinka",
+        "brand":  "Boreal",
+        "category":  "botinka",
+        "price":  277100,
+        "oldPrice":  290000,
+        "description":  "Boreal brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/db2ij8e347r1j1ll42u0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_038",
+        "slug":  "santoni-mexli-issiq-qishki-botinka-39-43-38",
+        "name":  "Mexli issiq qishki botinka 39-43",
+        "brand":  "Santoni",
+        "category":  "botinka",
+        "price":  288000,
+        "oldPrice":  550000,
+        "description":  "Santoni brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbj3rrhn2u4s73b1dig0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_039",
+        "slug":  "ranger-bog-ichli-baland-mavsumiy-botinka-39",
+        "name":  "Bog\u0027ichli baland mavsumiy botinka",
+        "brand":  "Ranger",
+        "category":  "botinka",
+        "price":  119000,
+        "oldPrice":  450000,
+        "description":  "Ranger brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dathgdfm6mg6a1br3gm0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_040",
+        "slug":  "alps-mo-ynali-qishki-botinka-39-44-40",
+        "name":  "Mo\u0027ynali qishki botinka 39-44",
+        "brand":  "Alps",
+        "category":  "botinka",
+        "price":  159990,
+        "oldPrice":  299990,
+        "description":  "Alps brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbpvprj48nfc738c47a0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_041",
+        "slug":  "vektor-kuzgi-va-qishki-botinka-38-45-41",
+        "name":  "Kuzgi va qishki botinka 38-45",
+        "brand":  "Vektor",
+        "category":  "botinka",
+        "price":  139000,
+        "oldPrice":  199000,
+        "description":  "Vektor brendidan kundalik kiyish uchun qulay va sifatli botinka.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/db0urk1g2sgkmd9himjg/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_042",
+        "slug":  "disher-emberwalk-mo-ynali-slipon-42",
+        "name":  "EmberWalk mo\u0027ynali slipon",
+        "brand":  "DISHER",
+        "category":  "sandal",
+        "price":  159600,
+        "oldPrice":  249000,
+        "description":  "DISHER brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/dbg51jf9upds73d7qir0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_043",
+        "slug":  "summer-yengil-yozgi-erkaklar-sandali-40-45-43",
+        "name":  "Yengil yozgi erkaklar sandali 40-45",
+        "brand":  "Summer",
+        "category":  "sandal",
+        "price":  29900,
+        "oldPrice":  59900,
+        "description":  "Summer brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d8d7gqrsv8vo2t0i861g/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_044",
+        "slug":  "breeze-kundalik-erkaklar-sandallari-44",
+        "name":  "Kundalik erkaklar sandallari",
+        "brand":  "Breeze",
+        "category":  "sandal",
+        "price":  239900,
+        "oldPrice":  500000,
+        "description":  "Breeze brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d8juvas9g1ktqmlss470/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_045",
+        "slug":  "comfort-yozgi-basanojka-sandal-40-45-45",
+        "name":  "Yozgi basanojka sandal 40-45",
+        "brand":  "Comfort",
+        "category":  "sandal",
+        "price":  99000,
+        "oldPrice":  139000,
+        "description":  "Comfort brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/cvr2ladpb7fbmqmn4ur0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale",
+                     "yangi"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_046",
+        "slug":  "sport-line-erkaklar-sport-sandallari-46",
+        "name":  "Erkaklar sport sandallari",
+        "brand":  "Sport Line",
+        "category":  "sandal",
+        "price":  58410,
+        "oldPrice":  59000,
+        "description":  "Sport Line brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d7dpqqk3obpufnhbf7t0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_047",
+        "slug":  "louluen-tepasi-sozlanadigan-sandal-47",
+        "name":  "Tepasi sozlanadigan sandal",
+        "brand":  "LOULUEN",
+        "category":  "sandal",
+        "price":  82000,
+        "oldPrice":  290000,
+        "description":  "LOULUEN brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d01pnumi4n37npapapag/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "sale"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    },
+    {
+        "id":  "p_048",
+        "slug":  "aero-sozlanadigan-tasmali-yengil-sandal-48",
+        "name":  "Sozlanadigan tasmali yengil sandal",
+        "brand":  "Aero",
+        "category":  "sandal",
+        "price":  99000,
+        "oldPrice":  null,
+        "description":  "Aero brendidan kundalik kiyish uchun qulay va sifatli sandal.",
+        "colors":  [
+                       {
+                           "name":  "Asosiy",
+                           "hex":  "#1A1A1A",
+                           "images":  [
+                                          "https://images.uzum.uz/d9pibjjsv8vsdeuftjo0/t_product_540_high.jpg"
+                                      ]
+                       }
+                   ],
+        "sizes":  [
+                      {
+                          "size":  "40",
+                          "stock":  4
+                      },
+                      {
+                          "size":  "41",
+                          "stock":  6
+                      },
+                      {
+                          "size":  "42",
+                          "stock":  5
+                      },
+                      {
+                          "size":  "43",
+                          "stock":  3
+                      },
+                      {
+                          "size":  "44",
+                          "stock":  2
+                      }
+                  ],
+        "tags":  [
+                     "yangi",
+                     "mashhur"
+                 ],
+        "isActive":  true,
+        "createdAt":  "2026-11-30"
+    }
 ]

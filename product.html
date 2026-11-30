@@ -264,6 +264,47 @@
       </section>
     </div>
 
+    <!-- Sharhlar va baholar -->
+    <section class="section reviews-section" aria-labelledby="reviews-heading" data-reviews-section hidden>
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <h2 id="reviews-heading">Sharhlar va baholar</h2>
+            <p class="text-small text-muted" data-reviews-summary>Hozircha sharhlar yoʻq</p>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-list" data-reviews-list></div>
+
+          <form class="reviews-form" data-review-form>
+            <h3>Sharh qoldirish</h3>
+            <div class="field">
+              <label for="review-author" class="field__label">Ismingiz</label>
+              <input id="review-author" name="author" type="text" class="input" placeholder="Masalan: Jasur" required>
+            </div>
+            <div class="field">
+              <label for="review-rating" class="field__label">Baho (1–5)</label>
+              <select id="review-rating" name="rating" class="input">
+                <option value="5">5 — Aʼlo</option>
+                <option value="4">4 — Yaxshi</option>
+                <option value="3">3 — Oʻrtacha</option>
+                <option value="2">2 — Qoniqarsiz</option>
+                <option value="1">1 — Yomon</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="review-text" class="field__label">Fikringiz</label>
+              <input id="review-text" name="text" type="text" class="input" placeholder="Sifati va oʻlchami haqida yozing..." required>
+            </div>
+            <div>
+              <button type="submit" class="btn btn--primary">Sharh yuborish</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- O'xshash mahsulotlar -->
     <section class="section related-section" aria-labelledby="related-heading" data-related-section hidden>
       <div class="container">

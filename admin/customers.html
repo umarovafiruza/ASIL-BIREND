@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijozlar — ASIL BRENT Admin</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="admin-topbar">
+      <div class="admin-topbar__left">
+        <a href="index.html" class="logo">ASIL BRENT</a>
+        <span class="admin-badge">Admin</span>
+      </div>
+      <a href="../index.html" class="btn btn--link">Saytni koʻrish</a>
+    </header>
+
+    <div class="admin-layout">
+      <aside class="admin-sidebar" aria-label="Admin menyu">
+        <a href="index.html" class="admin-nav__link">Dashboard</a>
+        <a href="products.html" class="admin-nav__link">Mahsulotlar</a>
+        <a href="product-edit.html" class="admin-nav__link">Mahsulot qoʻshish</a>
+        <a href="orders.html" class="admin-nav__link">Buyurtmalar</a>
+        <a href="customers.html" class="admin-nav__link is-active" aria-current="page">Mijozlar</a>
+        <button type="button" class="admin-nav__link admin-nav__link--danger" data-admin-logout>Chiqish</button>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-header">
+          <h1>Mijozlar</h1>
+        </div>
+
+        <div class="admin-toolbar">
+          <input type="search" class="input admin-toolbar__search" placeholder="Ism yoki telefon boʻyicha qidirish..." data-customer-search>
+        </div>
+
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Mijoz</th>
+                <th>Telefon</th>
+                <th>Buyurtmalar</th>
+                <th>Jami xarid</th>
+                <th>Soʻnggi faollik</th>
+              </tr>
+            </thead>
+            <tbody data-customers-body></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="../js/admin/customers.js"></script>
+</body>
+</html>
