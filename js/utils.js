@@ -2,6 +2,12 @@
    Utils JS — Sahifalar o'rtasida umumiy ishlatiladigan yordamchi funksiyalar.
    ========================================================================== */
 
+import {
+  isBackendEnabled,
+  fetchProductsFromDB,
+  createOrderInDB,
+} from './supabase-client.js';
+
 export const CATEGORY_LABELS = {
   krossovka: 'Krossovkalar',
   klassik: 'Klassik',
@@ -16,7 +22,7 @@ const USER_KEY = 'nom_user';
 const USERS_KEY = 'nom_users';
 const PRODUCTS_KEY = 'nom_products';
 const PRODUCTS_VER_KEY = 'nom_products_v';
-const PRODUCTS_VERSION = '2';
+const PRODUCTS_VERSION = '4';
 const ADMIN_AUTH_KEY = 'nom_admin_auth';
 const REVIEWS_KEY = 'nom_reviews';
 
@@ -156,6 +162,11 @@ export function saveOrder(orderData) {
   };
   orders.unshift(newOrder);
   localStorage.setItem(ORDERS_KEY, JSON.stringify(orders));
+  if (isBackendEnabled()) {
+    createOrderInDB(newOrder).catch((err) =>
+      console.warn('Buyurtmani bazaga yuborishda xato:', err)
+    );
+  }
   return newOrder;
 }
 
@@ -385,6 +396,14 @@ export function updateUserProfile(updates) {
  * Mahsulotlarni localStorage'dan oladi; bo'sh bo'lsa products.json dan yuklab saqlaydi.
  */
 export async function getProducts(jsonUrl = 'data/products.json') {
+  if (isBackendEnabled()) {
+    const dbProducts = await fetchProductsFromDB();
+    if (Array.isArray(dbProducts) && dbProducts.length) {
+      saveProducts(dbProducts);
+      return dbProducts;
+    }
+  }
+
   try {
     const ver = localStorage.getItem(PRODUCTS_VER_KEY);
     const raw = localStorage.getItem(PRODUCTS_KEY);

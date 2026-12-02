@@ -11,7 +11,10 @@ import {
   initScrollReveal,
 } from './utils.js';
 
+const PAGE_SIZE = 24;
 let allProducts = [];
+let lastFiltered = [];
+let visibleCount = PAGE_SIZE;
 
 const state = {
   category: '',
@@ -296,6 +299,8 @@ function applyFiltersAndRender() {
     return new Date(b.createdAt) - new Date(a.createdAt);
   });
 
+  lastFiltered = filtered;
+  visibleCount = PAGE_SIZE;
   updateHeaderTitle(filtered.length);
   renderActiveFilterChips();
   renderProducts(filtered);
@@ -450,16 +455,33 @@ function renderProducts(products) {
   if (!products.length) {
     grid.hidden = true;
     emptyState.hidden = false;
+    const loadWrap = document.querySelector('[data-load-more-wrap]');
+    if (loadWrap) loadWrap.hidden = true;
     return;
   }
 
   grid.hidden = false;
   emptyState.hidden = true;
 
+  const slice = products.slice(0, visibleCount);
   const favorites = getFavorites();
-  products.forEach((product, idx) => {
+  slice.forEach((product, idx) => {
     grid.appendChild(createProductCard(product, idx, favorites));
   });
+
+  const loadWrap = document.querySelector('[data-load-more-wrap]');
+  const loadBtn = document.querySelector('[data-load-more-btn]');
+  if (loadWrap && loadBtn) {
+    const remaining = products.length - slice.length;
+    loadWrap.hidden = remaining <= 0;
+    if (remaining > 0) {
+      loadBtn.textContent = `Yana koʻrsatish (${remaining} ta qoldi)`;
+      loadBtn.onclick = () => {
+        visibleCount += PAGE_SIZE;
+        renderProducts(lastFiltered);
+      };
+    }
+  }
 
   initScrollReveal();
 }

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <title>ASIL BRENT — Erkaklar oyoq kiyimi onlayn doʻkoni</title>
   <meta name="description" content="Erkaklar uchun zamonaviy krossovkalar, klassik tuflilar, botinkalar va sandallar.">
   <meta property="og:type" content="website">
@@ -23,6 +24,7 @@
   <link rel="stylesheet" href="css/pages/home.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Asosiy kontentga oʻtish</a>
 
   <!-- ======================== HEADER ======================== -->
   <header class="site-header" data-header>
@@ -161,7 +163,7 @@
   </div>
 
   <!-- ======================== ASOSIY QISM ======================== -->
-  <main>
+  <main id="main">
     <!-- 1. Hero bo'limi -->
     <section class="hero" aria-label="Asosiy taqdimot">
       <div class="container">
@@ -180,6 +182,8 @@
               src="assets/images/shoe-sneaker-white.jpg"
               alt="Oq charm erkaklar krossovkasi, yon tomondan koʻrinishi"
               class="hero__img"
+              fetchpriority="high"
+              decoding="async"
             >
           </div>
         </div>

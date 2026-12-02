@@ -375,3 +375,14 @@
 .skeleton-line--price {
   width: 45%;
 }
+
+/* 8. Yana ko'rsatish tugmasi */
+.catalog-load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-7);
+}
+
+.catalog-load-more[hidden] {
+  display: none;
+}

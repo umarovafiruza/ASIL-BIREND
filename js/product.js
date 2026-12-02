@@ -72,7 +72,19 @@ function showNotFound() {
  * Mahsulotning asosiy matn va narx ma'lumotlarini to'ldiradi.
  */
 function renderProductDetails(product) {
-  document.title = `${product.brand} ${product.name} — ASIL BRENT`;
+  const fullTitle = `${product.brand} ${product.name} — ASIL BRENT`;
+  document.title = fullTitle;
+
+  const descText = `${product.brand} ${product.name} — ${formatPrice(product.price)}. ${product.description || ''}`.trim();
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute('content', descText);
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  if (ogTitle) ogTitle.setAttribute('content', fullTitle);
+  const ogDesc = document.querySelector('meta[property="og:description"]');
+  if (ogDesc) ogDesc.setAttribute('content', descText);
+  const firstImg = product.colors?.[0]?.images?.[0];
+  const ogImage = document.querySelector('meta[property="og:image"]');
+  if (ogImage && firstImg) ogImage.setAttribute('content', firstImg);
 
   const catLabel = CATEGORY_LABELS[product.category] || product.category;
   const catLink = document.querySelector('[data-breadcrumb-cat]');
@@ -134,6 +146,8 @@ function renderGallery(colorObj) {
           src="${src}"
           alt="${currentProduct.brand} ${currentProduct.name}, ${colorObj.name}, rasm ${idx + 1}"
           class="gallery__img"
+          loading="${idx === 0 ? 'eager' : 'lazy'}"
+          decoding="async"
         >
       </div>
     `
@@ -150,7 +164,7 @@ function renderGallery(colorObj) {
         aria-current="${idx === 0 ? 'true' : 'false'}"
         data-thumb-index="${idx}"
       >
-        <img src="${src}" alt="">
+        <img src="${src}" alt="" loading="lazy" decoding="async">
       </button>
     `
     )

@@ -67,7 +67,7 @@ function renderCart() {
     row.className = 'cart-item';
     row.innerHTML = `
       <a href="product.html?slug=${encodeURIComponent(slug)}" class="cart-item__media">
-        <img src="${imageSrc}" alt="${title}" class="cart-item__img">
+        <img src="${imageSrc}" alt="${title}" class="cart-item__img" loading="lazy" decoding="async">
       </a>
       <div class="cart-item__body">
         <div class="cart-item__top">
